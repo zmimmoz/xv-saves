@@ -1,6 +1,0 @@
-version=1.0
-player=Valva
-trainer=Valva
-saved=1796056891
-playtime=510
-badges=0
